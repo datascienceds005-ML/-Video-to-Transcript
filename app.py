@@ -161,12 +161,12 @@ with gr.Blocks(title="Video to Transcript") as demo:
 
         with gr.Column(scale=2):
             transcript_output = gr.Textbox(
-                label="Transcript",
-                lines=18,
-                max_lines=30,
-                placeholder="Your transcript will appear here…",
-                show_copy_button=True,
-            )
+    label="Transcript",
+    lines=18,
+    max_lines=30,
+    placeholder="Your transcript will appear here…",
+    buttons=["copy"],   # show_copy_button=True की जगह यह लिखें
+)
 
     transcribe_btn.click(
         fn=transcribe_video,
